@@ -1,7 +1,7 @@
 #  Smart Hostel Allocation System
 A full-stack web application for managing student hostel applications, room allocation and hostel fee payment.
 **Stack:** HTML5 · CSS3 · Vanilla JavaScript · Node.js · Express.js · MySQL · Paystack
-> **Build status:** Phase 7 complete — admin read-only application visibility, added on top of Phases 1-6. Phase numbering beyond this point is being renegotiated per updated requirements; see below.
+
 > The design specification is in [`docs/phase1-design.md`](docs/phase1-design.md).
 ---
 ## Requirements
