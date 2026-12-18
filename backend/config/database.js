@@ -6,7 +6,9 @@ const pool = mysql.createPool({
   user: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD || '',
   database: process.env.DB_NAME || 'smart_hostel',
-
+  ssl: {
+  minVersion: 'TLSv1.2'
+  },
   waitForConnections: true,                                  
   connectionLimit: Number(process.env.DB_CONNECTION_LIMIT) || 10,
   queueLimit: 0,                                             
@@ -16,6 +18,7 @@ const pool = mysql.createPool({
   dateStrings: true,
 
   charset: 'utf8mb4_general_ci',
+  
 });
 
 
